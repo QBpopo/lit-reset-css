@@ -1,10 +1,17 @@
 {
-	"author": "+2",
+	"author": "QBpopo",
 	"name": "lit-reset-css",
-	"description": "",
-	"keywords": [],
-	"version": "alpha",
-	"license": "MIT",
+	"description": "A methodology for achieving true global CSS in Lit components",
+	"keywords": [
+		"lit",
+		"css",
+		"style",
+		"reset",
+		"web-components",
+		"shadow-dom"
+	],
+	"version": "0.0.0-alpha.1",
+	"license": "MIT OR Apache-2.0",
 	"type": "module",
 	"private": true,
 	"scripts": {
